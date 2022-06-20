@@ -22,4 +22,12 @@ Use the Table of Contents Below to get specific information about how to install
   - [Heartbeat Counting](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/HeartbeatCounting/README.HeartbeatCounting.txt)
   - [Interoceptive Awareness](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/InteroceptiveAwareness/README.InteroceptiveAwareness.txt)
   - [Monetary Incentive Delay](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/MonetaryIncentiveDelay/README.MonetaryIncentiveDelay.txt)
-  - 
+  - [NPU](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/NPU/README.md)
+  - [NCAIR](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/Ncair/README.md)
+  - [Neurosociometer](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/Neurosociometer/README.Neurosociometer.txt)
+  - [PlanningTask](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/PlanningTask/README.md)
+  - [Rest](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/Rest/README.REST.txt)
+  - [Rest_bb](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/Rest_bb/README.Rest.txt)
+  - [Slider](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/Slider/README.md)
+  - [Stop Signal](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/StopSignal/README.StopSignal.txt)
+  - [Data Mover](https://github.com/laureate-institute-for-brain-research/StimTool3/tree/public/DataMover)
