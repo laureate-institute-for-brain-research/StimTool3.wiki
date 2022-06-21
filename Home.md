@@ -32,3 +32,5 @@ Use the Table of Contents Below to get specific information about how to install
   - [Slider](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/Slider/README.md)
   - [Stop Signal](https://github.com/laureate-institute-for-brain-research/StimTool3/blob/public/StopSignal/README.StopSignal.txt)
   - [Data Mover](https://github.com/laureate-institute-for-brain-research/StimTool3/tree/public/DataMover)
+
+- [Citations](citations)
