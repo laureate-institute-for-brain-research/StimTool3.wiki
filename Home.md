@@ -5,6 +5,7 @@ Use the Table of Contents Below to get specific information about how to install
 
 ## Table of Contents
 - [About](about)
+- [Task Agreement](task-agreemant)
 - [Installation](installation)
 - [How To Run](how-to-run)
 - Tasks
