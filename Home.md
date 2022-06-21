@@ -1,10 +1,10 @@
-Welcome to the StimTool3 wiki!
+# Welcome to the StimTool3 wiki!
 
-StimTool3 is a program made using (PsychoPy3)[https://www.psychopy.org/] that contains tasks used to run in the fMRI Scanner.
 
 Use the Table of Contents Below to get specific information about how to install/about/more information about specific task.
 
 ## Table of Contents
+- [About](about)
 - [Installation](installation)
 - [How To Run](how-to-run)
 - Tasks
