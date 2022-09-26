@@ -8,7 +8,7 @@ This is used for the NPU task when controlling the schock device using the [Labj
 
 *Solution*:
 
-You must install the labjack-ljm pip package throuc psychopy's python version.
+You must install the labjack-ljm pip package through psychopy's python version.
 Run this line in the command prompt:
 
 `C:\Users\user> "C:\Program Files\PsychoPy\python.exe" -m pip install labjack-ljm`
