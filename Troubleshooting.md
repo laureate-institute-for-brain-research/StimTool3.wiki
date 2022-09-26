@@ -1,4 +1,5 @@
 # Troubleshooting
+
 This page contains various troubleshooting information when running StimTool3
 
 ## ModuleNotFoundError: No module named 'labjack'
@@ -11,3 +12,11 @@ You must install the labjack-ljm pip package throuc psychopy's python version.
 Run this line in the command prompt:
 
 `C:\Users\user> "C:\Program Files\PsychoPy\python.exe" -m pip install labjack-ljm`
+
+## ImportError: DLL load failed while importing cv2: The specified module could not be found.
+Don't know the exact reason why this occurs, probably due to incorrect version of opencv module with the psycho pacakge.
+
+Workaround is to just comment out line 36 in StimTool.py
+```python
+# import CameraDriver.CameraDriver as CD          // comment out line 36 like this
+```
