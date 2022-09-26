@@ -9,4 +9,5 @@ Use the Table of Contents Below to get specific information about how to install
 - [Installation](installation)
 - [How To Run](how-to-run)
 - [Tasks](tasks)
+- [Troubleshooting](Troubleshooting)
 - [Citations](citations)
