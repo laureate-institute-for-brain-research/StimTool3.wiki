@@ -14,8 +14,8 @@ Once you have that installed, go through the following steps:
    Experiment Order - select the study task list to run the sequence of task.
 
 Alternative Steps:
-1. Navigate to the stimtool3 repository in your filesystem.
-2. Add one of the shortcut links to your desktop or taskbar. (Note: you may need to edit the properties of the shortcut to point to the correct paths for the stimtool3 repo and for your installation of PsychoPy3.)
+1. Navigate to the stimtool3 folder in your filesystem.
+2. Add one of the shortcut links found in the folder to your desktop or taskbar. (Note: you may need to edit the properties of the shortcut to point to the correct paths for the stimtool3 repo and your installation of PsychoPy3.)
 3. Double-click the shortcut to open the primary dialogue window for stimtool3.
 4. The StimTool Dialogue will open. You can proceed to enter:
    Subject ID. Can be any string e.g. TEST
