@@ -10,8 +10,8 @@ You will need to open the corresponding `.params` (ex. `study-SMITH-2024-NEURO_s
 * `baud_rate 115200`
 
 ## ModuleNotFoundError: No module named 'labjack'
-This error occurs when because your computer does nto have ljm library installed.
-This is used for the NPU task when controlling the schock device using the [Labjack T4](https://labjack.com/products/t4) module.
+This error occurs when your computer does not have the ljm library installed.
+This is used for the NPU task when controlling the shock device using the [Labjack T4](https://labjack.com/products/t4) module.
 
 *Solution*:
 
