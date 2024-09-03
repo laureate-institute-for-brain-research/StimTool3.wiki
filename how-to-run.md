@@ -9,9 +9,9 @@ Once you have that installed, go through the following steps:
 2. Click the green '+' button to add the StimTool.py file.
 3. Highlight the StimTool.py file and click the Green Run button to run the script.
 4. The StimTool Dialogue will open and enter:
-   Subject ID. Can be any string e.g. TEST
-   Administrator ID. Can be any string e.g JT
-   Experiment Order - select the study task list to run the sequence of task.
+   * `Subject ID: Can be any string e.g. TEST`
+   * `Administrator ID: Can be any string e.g. JT`
+   * `Experiment Order: Select the study option to run the corresponding sequence of tasks.`
 
 Alternative Steps:
 1. Navigate to the stimtool3 folder in your filesystem.
