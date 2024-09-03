@@ -2,6 +2,13 @@
 
 This page contains various troubleshooting information when running StimTool3
 
+## serial.serialutil.SerialException: could not open port...
+This is typically due to misconfigured serial communication settings while using a task that is set up to mark events over a serial port.\
+You will need to open the corresponding `.params` (ex. `study-SMITH-2024-NEURO_session-behavioral.params`) file to confirm/correct the serial settings.
+* `signal_serial True`
+* `serial_port_address COM3`
+* `baud_rate 115200`
+
 ## ModuleNotFoundError: No module named 'labjack'
 This error occurs when because your computer does nto have ljm library installed.
 This is used for the NPU task when controlling the schock device using the [Labjack T4](https://labjack.com/products/t4) module.
